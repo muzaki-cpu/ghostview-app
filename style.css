@@ -1,0 +1,58 @@
+:root {
+  --bg: #07090f;
+  --card: #121726;
+  --text: #f4f7fb;
+  --muted: #98a2b3;
+  --accent: #fe2c55;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+}
+
+section {
+  max-width: 520px;
+  margin: 24px auto;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 16px;
+}
+
+h1 { margin-bottom: 14px; font-size: 1.4rem; }
+
+form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+
+input {
+  flex: 1;
+  min-width: 180px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.05);
+  color: var(--text);
+}
+
+button {
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+#loginError { width: 100%; color: #ff6b86; font-size: 0.9rem; }
+#profileBox, #videoResult { margin-top: 10px; }

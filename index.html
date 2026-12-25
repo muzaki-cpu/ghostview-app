@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GHOSTVIEW</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="loginView">
+    <h1>GhostView</h1>
+    <form id="loginForm">
+      <input type="password" id="passwordInput" placeholder="Password" required />
+      <button type="submit">Login</button>
+      <p id="loginError"></p>
+    </form>
+  </section>
+
+  <section id="dashboardView" hidden>
+    <header>
+      <strong>GHOSTVIEW</strong>
+      <button id="logoutBtn" type="button">Logout</button>
+    </header>
+    <form id="searchForm">
+      <input type="text" id="usernameInput" placeholder="username TikTok" required />
+      <button type="submit">Search</button>
+    </form>
+    <div id="profileBox"></div>
+    <form id="videoForm">
+      <input type="url" id="videoUrlInput" placeholder="https://www.tiktok.com/..." required />
+      <button type="submit">Load</button>
+    </form>
+    <div id="videoResult"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
